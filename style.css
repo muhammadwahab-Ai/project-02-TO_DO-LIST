@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: calibri;
+}
+
+body {
+    background-image: linear-gradient(to right, rgb(53, 22, 230), rgb(123, 7, 232));
+}
+
+#main-container {
+    width: 400px;
+    word-wrap: break-word;
+    max-height: auto;
+    margin: auto;
+    background-color: white;
+    margin-top: 100px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#Display {
+    width: 270px;
+    height: 40px;
+    border: none;
+    outline: none;
+    box-shadow: inset 2px 2px 10px gainsboro;
+    margin-top: 30px;
+       border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+#Display[placeholder] {
+    padding-left: 30px;
+}
+
+#AddBtn {
+    width: 70px;
+    height: 40px;
+    border: none;
+    outline: none;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    background-color: orange;
+}
+
+ul li {
+    padding-left: 30px;
+    margin-top: 20px;
+    list-style-type: none;
+}
+
+.span {
+
+    position: absolute;
+    right: 470px;
+}
+
+
